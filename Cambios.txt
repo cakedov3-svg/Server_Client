@@ -1,7 +1,0 @@
-1. Hemos añadido mensajes en la consola del servidor que van indicando la ejecución de las consultas.
-
-2. Hemos unido los hashmaps y sus respectivos controladores en una clase externa "tabla" para hacerlo más reutilizable (cuando vas a leer 
-una tabla, se solicita lectura al controlador, se lee y se libera la lectura del controlador; y viceversa con la escritura).
-
-3. Hemos modificado la implementación del productor/consumidor eliminando el booleano (que no era necesario) y añadiendo la propia acción de 
-producir/consumir dentro del monitor como nos indicaste (lo que hace necesario que el monitor contenga la referencia de almacén).
